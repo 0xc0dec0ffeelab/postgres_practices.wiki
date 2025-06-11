@@ -19,4 +19,5 @@
 
 ---
 
-- [pgroll](https://github.com/xataio/pgroll)
+- [pgroll](https://github.com/xataio/pgroll) - PostgreSQL zero-downtime migrations made easy
+- [pgstream](https://github.com/xataio/pgstream) - PostgreSQL replication with DDL changes (CDC)
