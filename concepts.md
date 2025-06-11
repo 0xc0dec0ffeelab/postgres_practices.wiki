@@ -1,5 +1,5 @@
 
-特性 | 主從複寫（Replication） | 分庫分表（Sharding）
+特性 | 主從複寫（Replication） | 多節點分片
 -- | -- | --
 節點數據內容 | 每個節點都一樣（主資料全同步） | 每個節點存不同分片資料
 寫入位置 | 只有主節點可寫 | 每個分片節點可獨立寫入
@@ -12,5 +12,8 @@
 JOIN、聚合（跨分片） | 無需處理 | 需要 coordinator 協調
 常見工具 | streaming replication、**Patroni** | Citus、pg_shardman、**YugabyteDB**
 
+主從複寫 = 讀寫分離
+
+Sharding 未必多節點
 
 
