@@ -5,7 +5,12 @@
 寫入位置 | 只有主節點可寫 | 每個分片節點可獨立寫入
 讀取擴展性 | 可讀多節點（讀寫分離） | 每個節點負責自己分片讀寫
 寫入擴展性 | 無法橫向擴展寫入 | 可橫向擴展寫入負載
+寫入瓶頸怎麼辦？ | 只能 scale-up（換大機） | 可以 scale-out（加節點）
+資料是否分散？ | ❌ 一模一樣 | ✅ 分散儲存
 用途 | 高可用性、故障容錯 | 高吞吐、高資料量、大表分區
-常見工具 | streaming replication、Patroni | Citus、pg_shardman、YugabyteDB
 資料分片策略 | 無分片，全資料同步 | 雜湊、range 等分片策略
 JOIN、聚合（跨分片） | 無需處理 | 需要 coordinator 協調
+常見工具 | streaming replication、**Patroni** | Citus、pg_shardman、**YugabyteDB**
+
+
+
