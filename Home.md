@@ -21,3 +21,6 @@
 
 - [pgroll](https://github.com/xataio/pgroll) - PostgreSQL zero-downtime migrations made easy
 - [pgstream](https://github.com/xataio/pgstream) - PostgreSQL replication with DDL changes (CDC)
+
+- [patroni](https://github.com/patroni/patroni?tab=readme-ov-file#how-patroni-works) - A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes
+
